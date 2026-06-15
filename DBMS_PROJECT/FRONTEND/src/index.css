@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f5f9;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+
+  body {
+    background-color: #f1f5f9;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply border border-slate-200 bg-white shadow-sm;
+  }
+
+  .glass-card {
+    @apply rounded-lg border border-slate-200 bg-white shadow-sm transition;
+  }
+
+  .badge-low {
+    @apply rounded-md border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-xs font-black uppercase tracking-wide text-emerald-700;
+  }
+  .badge-medium {
+    @apply rounded-md border border-amber-200 bg-amber-50 px-2.5 py-1 text-xs font-black uppercase tracking-wide text-amber-700;
+  }
+  .badge-high {
+    @apply rounded-md border border-rose-200 bg-rose-50 px-2.5 py-1 text-xs font-black uppercase tracking-wide text-rose-700;
+  }
+
+  .badge-success {
+    @apply rounded-md border border-teal-200 bg-teal-50 px-2.5 py-1 text-xs font-black uppercase tracking-wide text-teal-700;
+  }
+  .badge-failed {
+    @apply rounded-md border border-rose-200 bg-rose-50 px-2.5 py-1 text-xs font-black uppercase tracking-wide text-rose-700;
+  }
+}
